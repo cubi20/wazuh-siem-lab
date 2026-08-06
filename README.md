@@ -33,7 +33,7 @@ En la siguiente captura se ven las dos máquinas del laboratorio en ejecución: 
 la izquierda el servidor Wazuh (con su IP estática `192.168.56.10`) y a la
 derecha Kali Linux, donde se ejecutó el ataque.
 
-![Laboratorio en ejecución: servidor Wazuh y atacante Kali](img/02-lab-hydra.png)
+![Laboratorio en ejecución: servidor Wazuh y atacante Kali](Informe_lab_siem/img/02-lab-hydra.png)
 
 ---
 
@@ -75,7 +75,7 @@ y escaló la severidad. En la vista de Threat Hunting se observa la cadena
 completa: decenas de eventos individuales de nivel 5 que el motor agrupa en
 alertas de nivel 8 y, finalmente, de nivel 10.
 
-![Eventos en Threat Hunting mostrando la escalada de nivel 5 a 8 y 10](img/01-eventos-escalada.png)
+![Eventos en Threat Hunting mostrando la escalada de nivel 5 a 8 y 10](Informe_lab_siem/img/01-eventos-escalada.png)
 
 | rule.description | rule.id | rule.level | Interpretación |
 |---|---|---|---|
@@ -92,7 +92,7 @@ alertas de nivel 8 y, finalmente, de nivel 10.
 El detalle de la regla 40111 explica el mecanismo de detección y su valor para
 cumplimiento normativo:
 
-![Detalle de la regla 40111: frecuencia, MITRE y compliance](img/03-regla-40111-correlacion.png)
+![Detalle de la regla 40111: frecuencia, MITRE y compliance](Informe_lab_siem/img/03-regla-40111-correlacion.png)
 
 - **Lógica de correlación:** `Frequency 12` + `Timeframe 160` + `Same_source_ip:
   true` → la regla dispara cuando detecta **12 fallos de autenticación desde la
